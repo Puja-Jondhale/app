@@ -1,5 +1,5 @@
 import React from "react";
-import "./trusted.css";
+import "./Trusted.css";
 
 const TrustedSection = () => {
   const brands = [

@@ -9,7 +9,7 @@ import ImpactSection from "./component/Impact";
 import ProcessSection from "./component/Process";
 import TestimonialPage from "./component/TestimonialPage";
 import GreenerFuture from "./component/GreenerFuture";
-import ContactPage from "./component/Contactpage";
+import ContactPage from "./component/ContactPage";
 function App() {
   return (
     <>
